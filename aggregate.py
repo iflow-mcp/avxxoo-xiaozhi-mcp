@@ -14,6 +14,9 @@ register_email_tools(mcp)
 register_system_tools(mcp)
 register_web_tools(mcp)
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     mcp.run(transport="stdio")
 
+if __name__ == "__main__":
+    main()
